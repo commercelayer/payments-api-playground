@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
     // hostname, without scheme or port.
     ...(process.env.DEV_TUNNEL_HOST ? [process.env.DEV_TUNNEL_HOST] : []),
   ],
+  experimental: {
+    agentUpgrade: "security",
+  },
 }
 
 export default nextConfig

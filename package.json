@@ -25,7 +25,7 @@
     "@stripe/stripe-js": "^9.17.0",
     "braintree-web": "^3.147.0",
     "braintree-web-drop-in": "^1.48.0",
-    "next": "^16.4.3",
+    "next": "^16.5.3",
     "react": "^19",
     "react-dom": "^19"
   },
